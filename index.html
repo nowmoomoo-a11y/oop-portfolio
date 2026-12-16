@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hong Suyeon | GameDev &amp; OOP Portfolio</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; background: #f8fafc; color: #1e293b; line-height: 1.6; }
+    header { border-bottom: 2px solid #e2e8f0; padding-bottom: 20px; margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; }
+    .subtitle { color: #475569; margin: 0; }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .filter-btn { border: 1px solid #cbd5e1; background: #fff; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 0.9rem; }
+    .filter-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); }
+    .card-meta { font-size: 0.85rem; color: #64748b; margin-bottom: 6px; }
+    .card-title { margin: 0 0 10px; font-size: 1.2rem; }
+    .card-summary { margin: 0 0 14px; color: #334155; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .tag { background: #e2e8f0; color: #334155; padding: 2px 10px; border-radius: 6px; font-size: 0.8rem; }
+    .note-link { color: #2563eb; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .empty { text-align: center; padding: 40px; background: #fff; border-radius: 12px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hong Suyeon — GameDev &amp; Study Portfolio</h1>
+    <p class="subtitle">한국외국어대학교 컴퓨터공학부 | GDG-HUFS-8th-GameDev 스터디 및 실습 아카이브 (총 5건)</p>
+  </header>
+  <nav class="filters" aria-label="태그 필터">
+    <button class="filter-btn active" onclick="filterCards('ALL', this)">전체 보기</button>
+    <button class="filter-btn" onclick="filterCards('Animation', this)">#Animation</button>
+    <button class="filter-btn" onclick="filterCards('C#', this)">#C#</button>
+    <button class="filter-btn" onclick="filterCards('GameDev', this)">#GameDev</button>
+    <button class="filter-btn" onclick="filterCards('Lab', this)">#Lab</button>
+    <button class="filter-btn" onclick="filterCards('Study Note', this)">#Study Note</button>
+    <button class="filter-btn" onclick="filterCards('Unity', this)">#Unity</button>
+  </nav>
+  <main id="portfolio-list">
+    <article class="card" data-tags="Study Note,Unity,C#,GameDev">
+      <div class="card-meta">[Study Note] · 2026-11-19</div>
+      <h2 class="card-title">2026-11-19 세션 강의 노트 (홍수연)</h2>
+      <p class="card-summary">&lt;! 강의명, 섹션, 진도율 게이머 TV 2 보스 제작 1,2,3편 / 진도율 80% ( 코루틴 함수 몇개 직접 실습 x) &lt;! 강의 문장을 옮기지 말고 내 말로. 다른 두 사람이 읽고 이해할 수 있게 코루틴은 필요할 때만 독립적으로 돌아가는 &#x27;미니 업데이트 함수&#x27;이다...</p>
+      <div class="tags"><span class="tag">#Study Note</span><span class="tag">#Unity</span><span class="tag">#C#</span><span class="tag">#GameDev</span></div>
+      <a class="note-link" href="Fall-Study-notes/2026-11-19.md">원본 마크다운 노트 보기 →</a>
+    </article>
+    <article class="card" data-tags="Study Note,Unity,C#,GameDev">
+      <div class="card-meta">[Study Note] · 2026-11-12</div>
+      <h2 class="card-title">11-12 강의노트 (홍수연)</h2>
+      <p class="card-summary">&lt;! 강의명, 섹션, 진도율 고박사의 2D 플랫포머 섹션 5, 100% 고박사의 2D 플랫포머 섹션 6, 80% &lt;! 강의 문장을 옮기지 말고 내 말로. 다른 두 사람이 읽고 이해할 수 있게 두 캐릭터가 부딪혔을 땐 물리 본체와 자식 오브젝트에서 트리거 변수를 선언한 ...</p>
+      <div class="tags"><span class="tag">#Study Note</span><span class="tag">#Unity</span><span class="tag">#C#</span><span class="tag">#GameDev</span></div>
+      <a class="note-link" href="Fall-Study-notes/2026-11-12.md">원본 마크다운 노트 보기 →</a>
+    </article>
+    <article class="card" data-tags="Study Note,Unity,C#,GameDev">
+      <div class="card-meta">[Study Note] · 2026-10-30</div>
+      <h2 class="card-title">10-30 강의노트 (홍수연)</h2>
+      <p class="card-summary">&lt;! 강의명, 섹션, 진도율 (1) 따라하면서 배우는 고박사의 유니티 기초 세션 215까지 / 진도율 체감 80% (타일맵 실습 부족)&lt;br / (2) 2D 플랫포머 세션 2 끝까지 / 진도율 체감 65% &lt;! 강의 문장을 옮기지 말고 내 말로. 다른 두 사람이 읽고 ...</p>
+      <div class="tags"><span class="tag">#Study Note</span><span class="tag">#Unity</span><span class="tag">#C#</span><span class="tag">#GameDev</span></div>
+      <a class="note-link" href="Fall-Study-notes/2026-10-30.md">원본 마크다운 노트 보기 →</a>
+    </article>
+    <article class="card" data-tags="Study Note,Unity,C#,GameDev">
+      <div class="card-meta">[Study Note] · 2026-10-06</div>
+      <h2 class="card-title">10.6 세션 강의 노트 (홍수연)</h2>
+      <p class="card-summary">&lt;! 강의명, 섹션, 진도율. 트랙이 나뉜 주면 어느 트랙인지도 1. 게이머 티비~유니티가 어려운 입문자를 위한 강의 섹션 전체, 진도율 100% 2. 따라하면서 배우는 고박사의 유니티 기초 섹션 1 &lt;! 강의 문장을 옮기지 말고 내 말로. 다른 트랙 사람이 읽고 이해...</p>
+      <div class="tags"><span class="tag">#Study Note</span><span class="tag">#Unity</span><span class="tag">#C#</span><span class="tag">#GameDev</span></div>
+      <a class="note-link" href="Fall-Study-notes/2026-10-6%20%281%29.md">원본 마크다운 노트 보기 →</a>
+    </article>
+    <article class="card" data-tags="Lab,Unity,Animation,GameDev">
+      <div class="card-meta">[Lab] · 2026-10-01</div>
+      <h2 class="card-title">실험: (스켈레톤 애니메이팅 #1) (홍수연)</h2>
+      <p class="card-summary">&lt;! 강의 밖에서 해 본 것. 예: 2편 적 스폰을 오브젝트 풀링으로 바꾸기, 추가 강의, 좋아하는 게임 분석. notes/아이디/lab주제.md 로 저장 화면 상에 보이는 player를 만들기 위한 방법은 여러가지가 있다. 별도의 애니메이션 없이 이미지 만으로 캐릭터...</p>
+      <div class="tags"><span class="tag">#Lab</span><span class="tag">#Unity</span><span class="tag">#Animation</span><span class="tag">#GameDev</span></div>
+      <a class="note-link" href="lab-%EC%8A%A4%EC%BC%88%EB%A0%88%ED%86%A4%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%ED%8C%85%231.md">원본 마크다운 노트 보기 →</a>
+    </article>
+  </main>
+  <script>
+    function filterCards(tag, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.card').forEach(card => {
+        const tags = card.dataset.tags.split(',');
+        card.style.display = (tag === 'ALL' || tags.includes(tag)) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
